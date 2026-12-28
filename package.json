@@ -23,8 +23,8 @@
     "lighthouse": "lhci autorun"
   },
   "devDependencies": {
-    "@lhci/cli": "^0.16.1",
-    "prettier": "^3.4.2",
+    "@lhci/cli": "^0.18.0",
+    "prettier": "^3.10.3",
     "wait-on": "^9.5.1"
   },
   "allowScripts": {
